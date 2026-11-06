@@ -1,0 +1,15 @@
+.git
+.github
+.venv
+venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+Backend/__pycache__
+ML/__pycache__
+Backend/.env
+scratch
+.vscode
+*.log
+

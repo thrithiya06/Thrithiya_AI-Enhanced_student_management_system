@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Enhanced Student Management System | Gradious Project</title>
+  <link rel="stylesheet" href="styles.css?v=20261106_3" />
+</head>
+<body>
+  <!-- Unified Common Login Page (Centered Overlay) -->
+  <div id="authScreen" class="auth-screen-overlay">
+    <div class="auth-card">
+      <h2 class="auth-title">Sign In</h2>
+
+      <div id="loginAlertBox" class="auth-alert hidden" role="alert"></div>
+
+      <form id="unifiedLoginForm" onsubmit="event.preventDefault(); handleUnifiedLogin(event); return false;" class="auth-form" novalidate action="javascript:void(0);">
+        <div class="auth-field-group">
+          <input
+            type="text"
+            id="loginIdentifier"
+            class="auth-input"
+            placeholder="Username"
+            autocomplete="username"
+            onkeydown="if(event.key==='Enter'){event.preventDefault(); handleUnifiedLogin(event);}"
+            required
+          />
+        </div>
+
+        <div class="auth-field-group">
+          <input
+            type="password"
+            id="loginPassword"
+            class="auth-input"
+            placeholder="Password"
+            autocomplete="current-password"
+            onkeydown="if(event.key==='Enter'){event.preventDefault(); handleUnifiedLogin(event);}"
+            required
+          />
+        </div>
+
+        <button type="button" id="loginSubmitBtn" class="auth-btn" onclick="handleUnifiedLogin(event)">
+          Sign In
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Main Application Dashboard Container (Hidden until logged in) -->
+  <div id="appDashboard" class="app-dashboard-container hidden">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="appSidebar">
+      <div class="brand">
+        <div class="brand-logo">AI</div>
+        <div class="brand-text">
+          <h1>EduPulse AI</h1>
+        </div>
+      </div>
+
+      <nav class="nav-menu" id="sidebarNav">
+        <button class="nav-item active" data-tab="dashboard" id="navItemDashboard" onclick="switchTab('dashboard')">
+          <span class="nav-icon">📊</span>
+          <span id="navLabelDashboard">Admin Dashboard</span>
+        </button>
+        <button class="nav-item" data-tab="faculty-dashboard" id="navItemFacultyDashboard" onclick="switchTab('faculty-dashboard')">
+          <span class="nav-icon">📚</span>
+          <span>Faculty Dashboard</span>
+        </button>
+        <button class="nav-item" data-tab="student-portal" id="navItemStudentPortal" onclick="switchTab('student-portal')">
+          <span class="nav-icon">🎓</span>
+          <span id="navLabelStudentPortal">Student Dashboard</span>
+        </button>
+        <button class="nav-item" data-tab="attendance" id="navItemAttendance" onclick="switchTab('attendance')">
+          <span class="nav-icon">📅</span>
+          <span>Attendance Management</span>
+        </button>
+        <button class="nav-item" data-tab="marks" id="navItemMarks" onclick="switchTab('marks')">
+          <span class="nav-icon">📝</span>
+          <span>Marks &amp; Grades</span>
+        </button>
+        <button class="nav-item" data-tab="ml-predictor" id="navItemML" onclick="switchTab('ml-predictor')">
+          <span class="nav-icon">🌳</span>
+          <span>ML Predictor (Decision Tree)</span>
+        </button>
+        <button class="nav-item" data-tab="genai-report" id="navItemAI" onclick="switchTab('genai-report')">
+          <span class="nav-icon">✨</span>
+          <span>Groq GenAI Report Generator</span>
+        </button>
+        <button class="nav-item" data-tab="auth-view" id="navItemAuth" onclick="switchTab('auth-view')">
+          <span class="nav-icon">🔐</span>
+          <span>User Accounts &amp; Roles</span>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-wrapper" id="appMain">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div>
+          <h2 id="pageTitle">Student Management &amp; Performance Overview</h2>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="user-pill" id="activeUserPill" onclick="handleUserPillClick()" title="User Profile">
+            <div class="avatar" id="userAvatar">TA</div>
+            <div class="user-meta">
+              <strong id="userNameDisplay">Thrithiya Admin</strong>
+              <span id="userRoleDisplay">Admin • Logged In</span>
+            </div>
+          </div>
+          <button class="btn btn-primary" id="topbarAddStudentBtn" onclick="openAddStudentModal()">+ Add Student</button>
+          <button class="btn btn-outline" id="topbarLogoutBtn" onclick="handleLogout()" title="Sign out of system">🚪 Logout</button>
+        </div>
+      </header>
+
+    <!-- Notification Toast -->
+    <div id="toastBanner" class="toast hidden"></div>
+
+    <!-- ================================================================== -->
+    <!-- TAB 1: DASHBOARD & STUDENT RECORDS                                 -->
+    <!-- ================================================================== -->
+    <section id="tab-dashboard" class="tab-section active">
+      <!-- KPI Summary Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Total Enrolled Students</span>
+          <strong class="kpi-value" id="kpiTotalStudents">6</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Average Attendance</span>
+          <strong class="kpi-value" id="kpiAvgAttendance">75.8%</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Average Exam / Assign</span>
+          <strong class="kpi-value" id="kpiAvgMarks">66.6</strong>
+        </div>
+        <div class="kpi-card highlight">
+          <span class="kpi-label">Decision Tree Distribution</span>
+          <div class="category-mini-pills">
+            <span class="badge badge-high" id="kpiHighCount">2 High</span>
+            <span class="badge badge-avg" id="kpiAvgCount">2 Avg</span>
+            <span class="badge badge-risk" id="kpiRiskCount">2 At Risk</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter & Search Controls -->
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3>Student Academic Directory</h3>
+          </div>
+          <div class="filter-bar">
+            <input type="text" id="searchInput" class="input-field" placeholder="Search name, ID, stream..." oninput="renderStudentTable()" />
+            <select id="filterCategory" class="input-field" onchange="renderStudentTable()">
+              <option value="All">All Performance Categories</option>
+              <option value="High Performer">High Performer</option>
+              <option value="Average Performer">Average Performer</option>
+              <option value="At Risk">At Risk</option>
+            </select>
+            <select id="filterGrade" class="input-field" onchange="renderStudentTable()">
+              <option value="All">All Grades</option>
+              <option value="Grade 9">Grade 9</option>
+              <option value="Grade 10">Grade 10</option>
+              <option value="Grade 11">Grade 11</option>
+              <option value="Grade 12">Grade 12</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Student ID</th>
+                <th>Student Name &amp; Email</th>
+                <th>Grade &amp; Stream</th>
+                <th class="num">Attendance</th>
+                <th class="num">Exam Marks</th>
+                <th class="num">Assignments</th>
+                <th class="num">Study Hrs/Wk</th>
+                <th>ML Predicted Category</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="studentTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB: FACULTY ACADEMIC DASHBOARD                                    -->
+    <!-- ================================================================== -->
+    <section id="tab-faculty-dashboard" class="tab-section">
+      <!-- Faculty Welcome Banner -->
+      <div class="faculty-hero-banner">
+        <div class="faculty-hero-info">
+          <span class="badge badge-avg">Faculty Academic Portal</span>
+          <h2 id="facultyWelcomeHeading">Welcome, Prof. R. Karthik</h2>
+          <p id="facultyAssignedStreamsText">Assigned Academic Classes: <strong>Computer Science &amp; Mathematics</strong></p>
+        </div>
+        <div class="faculty-hero-meta">
+          <div class="faculty-meta-box">
+            <span class="meta-sub">Role</span>
+            <strong>Faculty / Teacher</strong>
+          </div>
+          <div class="faculty-meta-box">
+            <span class="meta-sub">Permissions</span>
+            <strong>Attendance &amp; Marks Evaluator</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faculty Assigned Class KPIs -->
+      <div class="kpi-grid mt-16">
+        <div class="kpi-card">
+          <span class="kpi-label">Assigned Class Students</span>
+          <strong class="kpi-value" id="facultyKpiTotalStudents">0</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Assigned Class Attendance</span>
+          <strong class="kpi-value" id="facultyKpiAvgAttendance">0.0%</strong>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Assigned Exam Marks Avg</span>
+          <strong class="kpi-value" id="facultyKpiAvgMarks">0.0</strong>
+        </div>
+        <div class="kpi-card highlight">
+          <span class="kpi-label">Assigned Class Risk Profile</span>
+          <div class="category-mini-pills">
+            <span class="badge badge-high" id="facultyKpiHighCount">0 High</span>
+            <span class="badge badge-avg" id="facultyKpiAvgCount">0 Avg</span>
+            <span class="badge badge-risk" id="facultyKpiRiskCount">0 At Risk</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Faculty Class Directory Table -->
+      <div class="card mt-16">
+        <div class="card-header">
+          <div>
+            <h3>Assigned Class Directory &amp; Academic Evaluation</h3>
+            <p>Manage attendance, enter evaluation marks, and run ML &amp; GenAI diagnostics for your assigned students.</p>
+          </div>
+          <div class="filter-group">
+            <input type="text" id="facultySearchInput" class="input-field" placeholder="Search assigned students..." oninput="renderFacultyStudentTable()" />
+            <select id="facultyFilterStream" class="input-field" onchange="renderFacultyStudentTable()">
+              <option value="All">All Assigned Classes</option>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Mathematics">Mathematics</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Student Name &amp; Email</th>
+                <th>Grade &amp; Stream</th>
+                <th class="num">Attendance</th>
+                <th class="num">Exam Marks</th>
+                <th class="num">Assignments</th>
+                <th>ML Classification</th>
+                <th>Academic Actions</th>
+              </tr>
+            </thead>
+            <tbody id="facultyStudentTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 2: ATTENDANCE MANAGEMENT                                       -->
+    <!-- ================================================================== -->
+    <section id="tab-attendance" class="tab-section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3>Attendance Management System</h3>
+            <p>Record daily attendance status (Present / Absent / Late) or adjust total &amp; attended classes. Updating attendance automatically re-runs the Decision Tree classifier.</p>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Student ID</th>
+                <th>Full Name</th>
+                <th>Grade &amp; Stream</th>
+                <th class="num">Attended / Total Classes</th>
+                <th class="num">Attendance %</th>
+                <th>ML Status Impact</th>
+                <th>Quick Session Log</th>
+                <th>Manual Percentage Update</th>
+              </tr>
+            </thead>
+            <tbody id="attendanceTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 3: MARKS & GRADES MANAGEMENT                                   -->
+    <!-- ================================================================== -->
+    <section id="tab-marks" class="tab-section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h3>Academic Marks, Grades &amp; Assignment Scores</h3>
+            <p>Manage examination scores, coursework assignment grades, weekly study hours, and GPA. Every update triggers live Scikit-Learn Decision Tree re-evaluation.</p>
+          </div>
+        </div>
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Student ID</th>
+                <th>Full Name</th>
+                <th class="num">Exam Marks (/100)</th>
+                <th class="num">Assignment Score (/100)</th>
+                <th class="num">Study Hours / Wk</th>
+                <th class="num">Previous GPA (/4.0)</th>
+                <th>Letter Grade</th>
+                <th>ML Prediction</th>
+                <th>Save Changes</th>
+              </tr>
+            </thead>
+            <tbody id="marksTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 4: MACHINE LEARNING MODULE (DECISION TREE PREDICTOR)           -->
+    <!-- ================================================================== -->
+    <section id="tab-ml-predictor" class="tab-section">
+      <div class="two-col-grid">
+        <!-- Left Column: Interactive Input Form -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Decision Tree Performance Predictor</h3>
+              <p>Algorithm: <code>DecisionTreeClassifier(criterion='gini', max_depth=5)</code></p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Load Metrics from Existing Student (Optional)</label>
+            <select id="mlStudentSelect" class="input-field full-width" onchange="populateMLFromStudent()">
+              <option value="">-- Custom Student Input --</option>
+            </select>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label>Attendance Percentage (%)</label>
+              <strong id="valMlAttendance">82.0%</strong>
+            </div>
+            <input type="range" id="mlAttendance" min="30" max="100" step="0.5" value="82.0" oninput="syncMLSliders()" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label>Examination Marks (/100)</label>
+              <strong id="valMlExam">74.0</strong>
+            </div>
+            <input type="range" id="mlExam" min="15" max="100" step="0.5" value="74.0" oninput="syncMLSliders()" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label>Assignment Scores (/100)</label>
+              <strong id="valMlAssign">78.0</strong>
+            </div>
+            <input type="range" id="mlAssign" min="15" max="100" step="0.5" value="78.0" oninput="syncMLSliders()" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label>Weekly Study Hours (hrs/week)</label>
+              <strong id="valMlStudy">12.5 hrs</strong>
+            </div>
+            <input type="range" id="mlStudy" min="1" max="28" step="0.5" value="12.5" oninput="syncMLSliders()" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-header">
+              <label>Previous GPA (0.0 – 4.0 Scale)</label>
+              <strong id="valMlGpa">3.10</strong>
+            </div>
+            <input type="range" id="mlGpa" min="1.0" max="4.0" step="0.05" value="3.10" oninput="syncMLSliders()" />
+          </div>
+
+          <div class="preset-buttons">
+            <button class="btn btn-outline btn-sm" onclick="setMLPreset(94, 91, 93, 18, 3.85)">Load High Performer Sample</button>
+            <button class="btn btn-outline btn-sm" onclick="setMLPreset(76, 65, 74, 10.5, 2.85)">Load Average Sample</button>
+            <button class="btn btn-outline btn-sm" onclick="setMLPreset(56, 43, 49, 5, 1.85)">Load At-Risk Sample</button>
+          </div>
+
+          <button class="btn btn-primary full-width mt-12" onclick="runMLPrediction()">
+            Run Decision Tree Prediction
+          </button>
+        </div>
+
+        <!-- Right Column: Prediction Output & Feature Importances -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Model Output &amp; Diagnostic Telemetry</h3>
+              <p>Trained on <code>student_performance_data.csv</code> (600 records • Saved in <code>student_model.pkl</code>)</p>
+            </div>
+          </div>
+
+          <div class="prediction-result-box" id="mlResultBox">
+            <span class="result-label">PREDICTED PERFORMANCE CATEGORY</span>
+            <div class="result-badge-wrap">
+              <span class="badge badge-high badge-lg" id="mlPredCategory">High Performer</span>
+            </div>
+            <p class="result-confidence">Decision Tree Confidence: <strong id="mlPredConfidence">96.2%</strong></p>
+          </div>
+
+          <div class="prob-section">
+            <h4>Class Probability Distribution</h4>
+            <div id="probBarsContainer" class="bars-list"></div>
+          </div>
+
+          <div class="prob-section">
+            <h4>Decision Tree Gini Feature Importances</h4>
+            <div id="featureImportanceContainer" class="bars-list"></div>
+          </div>
+
+          <div class="mt-12">
+            <button class="btn btn-secondary full-width" onclick="sendMLToGenAI()">
+              ✨ Generate Groq AI Report for These Metrics →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 5: GENERATIVE AI MODULE (GROQ LLM REPORT GENERATOR)            -->
+    <!-- ================================================================== -->
+    <section id="tab-genai-report" class="tab-section">
+      <div class="two-col-grid">
+        <!-- Left Column: Student Selection & Groq API Configuration -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Groq LLM Performance Report Generator</h3>
+              <p>Generates personalized student feedback based on Attendance, Marks, and ML Predicted Category.</p>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Select Student Record</label>
+            <select id="aiStudentSelect" class="input-field full-width" onchange="populateAIFromStudent()">
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Student Name</label>
+              <input type="text" id="aiStudentName" class="input-field full-width" value="Rohan Verma" />
+            </div>
+            <div class="form-group">
+              <label>Grade &amp; Stream</label>
+              <input type="text" id="aiStudentStream" class="input-field full-width" value="Grade 10 • Physics" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Attendance (%)</label>
+              <input type="number" id="aiAttendance" class="input-field full-width" value="76.0" step="0.5" />
+            </div>
+            <div class="form-group">
+              <label>Exam Marks (/100)</label>
+              <input type="number" id="aiExamMarks" class="input-field full-width" value="65.0" step="0.5" />
+            </div>
+            <div class="form-group">
+              <label>Assignment (/100)</label>
+              <input type="number" id="aiAssignScore" class="input-field full-width" value="74.0" step="0.5" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Study Hours / Wk</label>
+              <input type="number" id="aiStudyHours" class="input-field full-width" value="10.5" step="0.5" />
+            </div>
+            <div class="form-group">
+              <label>ML Predicted Category</label>
+              <input type="text" id="aiPredictedCat" class="input-field full-width" value="Average Performer" readonly />
+            </div>
+          </div>
+
+          <!-- Groq API Key Override Box -->
+          <div class="groq-override-card">
+            <label for="groqApiKeyInput" class="groq-override-label">
+              Groq API Key (Optional Override — or configure <code>GROQ_API_KEY</code> in <code>Backend/.env</code>)
+            </label>
+            <input
+              type="password"
+              id="groqApiKeyInput"
+              class="input-field full-width"
+              placeholder="gsk_... (Leave blank to use Backend/.env or built-in analytical engine)"
+              autocomplete="off"
+            />
+            <span class="groq-override-meta">
+              Model: llama-3.3-70b-versatile via https://api.groq.com/openai/v1/chat/completions
+            </span>
+          </div>
+
+          <button class="btn btn-primary full-width" id="btnGenerateReport" onclick="generateGroqReport()">
+            ✨ Generate Personalized Performance Report
+          </button>
+        </div>
+
+        <!-- Right Column: Generated Report Preview -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Generated Student Performance Report</h3>
+              <p id="aiReportModelMeta">Model: Groq (llama-3.3-70b-versatile)</p>
+            </div>
+            <div class="btn-group">
+              <button class="btn btn-outline btn-sm" onclick="copyAIReport()">Copy Text</button>
+              <button class="btn btn-outline btn-sm" onclick="window.print()">Print / PDF</button>
+            </div>
+          </div>
+
+          <div id="aiReportOutput" class="ai-report-card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 6: STUDENT PERSONAL ACADEMIC PORTAL                            -->
+    <!-- ================================================================== -->
+    <section id="tab-student-portal" class="tab-section">
+      <div class="student-hero-card">
+        <div class="student-hero-avatar" id="stuPortalAvatar">AS</div>
+        <div class="student-hero-info">
+          <div class="student-hero-badges">
+            <span class="badge badge-high" id="stuPortalCatBadge">High Performer</span>
+            <span class="student-code-pill" id="stuPortalCode">STU1001</span>
+          </div>
+          <h2 id="stuPortalName">Aarav Sharma</h2>
+          <p id="stuPortalMeta">Grade 12 • Computer Science • aarav.sharma@school.edu</p>
+        </div>
+        <div class="student-hero-right">
+          <div class="portal-stat-box">
+            <span class="stat-label">Academic GPA</span>
+            <strong class="stat-value" id="stuPortalGpa">3.85 / 4.0</strong>
+          </div>
+        </div>
+      </div>
+
+      <!-- Student Personal KPIs -->
+      <div class="kpi-grid mt-16">
+        <div class="kpi-card">
+          <span class="kpi-label">Class Attendance</span>
+          <strong class="kpi-value" id="stuPortalAttendance">94.0%</strong>
+          <span class="kpi-sub" id="stuPortalAttClasses">94 of 100 sessions attended</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Examination Score</span>
+          <strong class="kpi-value" id="stuPortalExam">91.5 / 100</strong>
+          <span class="kpi-sub">Formal assessments mark</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Coursework Assignments</span>
+          <strong class="kpi-value" id="stuPortalAssign">93.0 / 100</strong>
+          <span class="kpi-sub">Continuous practical evaluation</span>
+        </div>
+        <div class="kpi-card highlight">
+          <span class="kpi-label">Weekly Study Routine</span>
+          <strong class="kpi-value" id="stuPortalStudyHours">18.0 hrs/wk</strong>
+          <span class="kpi-sub" id="stuPortalLetter">Grade Letter: A+</span>
+        </div>
+      </div>
+
+      <!-- Student Performance Details & Groq AI Report -->
+      <div class="two-col-grid mt-16">
+        <!-- Decision Tree Classification Card -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Decision Tree Performance Analysis</h3>
+              <p>Machine Learning classification based on academic and attendance indicators</p>
+            </div>
+            <span class="badge badge-lg badge-high" id="stuPortalCategoryPill">High Performer</span>
+          </div>
+
+          <div class="pred-summary-box">
+            <div>
+              <span class="pred-label">Classification Confidence</span>
+              <strong class="pred-value" id="stuPortalConfidence">98.5%</strong>
+            </div>
+            <div>
+              <span class="pred-label">ML Model Type</span>
+              <strong style="color:#0f172a;font-size:14px;">CART Decision Tree (Gini)</strong>
+            </div>
+          </div>
+
+          <div class="pred-bars mt-16">
+            <label style="font-size:12.5px;font-weight:600;color:#475569;">Class Probability Distribution</label>
+            <div id="stuPortalProbBars" class="prob-bars-stack mt-8"></div>
+          </div>
+
+          <div class="mt-16">
+            <label style="font-size:12.5px;font-weight:600;color:#475569;">Key Feature Contributions</label>
+            <div class="feature-tags mt-8">
+              <span class="feature-tag">Exam Marks (48.2%)</span>
+              <span class="feature-tag">Attendance (31.4%)</span>
+              <span class="feature-tag">Assignments (12.6%)</span>
+              <span class="feature-tag">Study Hours (4.8%)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Personalized Groq AI Report -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Personalized Groq AI Performance Report</h3>
+              <p>LLM diagnostic synthesis with personalized strengths and 4-week roadmap</p>
+            </div>
+            <div class="btn-group">
+              <button class="btn btn-primary btn-sm" id="btnStudentGenerateReport" onclick="generateStudentOwnReport()">✨ Refresh Report</button>
+              <button class="btn btn-outline btn-sm" onclick="copyStudentPortalReport()">📋 Copy Report</button>
+            </div>
+          </div>
+
+          <div id="stuPortalReportContent" class="ai-report-card">
+            <!-- Dynamic Markdown / HTML Content -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB 7: USER ACCOUNTS & REGISTRATION                                -->
+    <!-- ================================================================== -->
+    <section id="tab-auth-view" class="tab-section">
+      <div class="two-col-grid">
+        <!-- System User Accounts Directory Card -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>System User Accounts &amp; Roles</h3>
+              <p>Loaded live via <code>GET /api/auth/users</code> (Admin-only RBAC protection)</p>
+            </div>
+            <button class="btn btn-outline btn-sm" onclick="fetchUsersList()">🔄 Refresh</button>
+          </div>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>User &amp; Email</th>
+                  <th>Role</th>
+                  <th>Assigned Scope</th>
+                </tr>
+              </thead>
+              <tbody id="systemUsersTableBody"></tbody>
+            </table>
+          </div>
+
+          <div class="demo-credentials-box mt-12">
+            <strong>Quick Demo Accounts:</strong>
+            <div class="preset-buttons mt-8">
+              <button class="btn btn-outline btn-sm" onclick="fillDemoLogin('admin@school.edu', 'admin123')">Admin (Thrithiya)</button>
+              <button class="btn btn-outline btn-sm" onclick="fillDemoLogin('karthik@school.edu', 'teacher123')">Faculty (Prof. Karthik)</button>
+              <button class="btn btn-outline btn-sm" onclick="fillDemoLogin('aarav.sharma@school.edu', 'student123')">Student (Aarav)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Registration Card -->
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>New User / Student Registration</h3>
+              <p>Create a new account via <code>POST /api/auth/register</code></p>
+            </div>
+          </div>
+
+          <form onsubmit="handleRegister(event)">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" id="regName" class="input-field full-width" placeholder="e.g., Ananya Rao" required />
+            </div>
+            <div class="form-group">
+              <label>School Email</label>
+              <input type="email" id="regEmail" class="input-field full-width" placeholder="ananya.rao@school.edu" required />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Password</label>
+                <input type="password" id="regPassword" class="input-field full-width" placeholder="Minimum 4 characters" required />
+              </div>
+              <div class="form-group">
+                <label>Account Role</label>
+                <select id="regRole" class="input-field full-width">
+                  <option value="Student">Student</option>
+                  <option value="Faculty">Faculty</option>
+                  <option value="Admin">Admin</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-secondary full-width">Register Account</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================== -->
+    <!-- TAB: UNAUTHORIZED ACCESS (403 FORBIDDEN)                            -->
+    <!-- ================================================================== -->
+    <section id="tab-unauthorized" class="tab-section">
+      <div class="unauthorized-container">
+        <div class="unauthorized-card">
+          <div class="unauthorized-icon-badge">🚫</div>
+          <h2 class="unauthorized-title">Access Denied — 403 Forbidden</h2>
+          <p class="unauthorized-desc" id="unauthorizedMessage">
+            You do not possess the required permissions to access this academic or administrative module.
+          </p>
+
+          <div class="unauthorized-metadata-box">
+            <div class="unauth-meta-row">
+              <span class="unauth-meta-label">Current Role:</span>
+              <span class="unauth-meta-val badge badge-risk" id="unauthorizedUserRole">Student</span>
+            </div>
+            <div class="unauth-meta-row">
+              <span class="unauth-meta-label">Attempted Module:</span>
+              <span class="unauth-meta-val" id="unauthorizedAttemptedRoute">User Accounts &amp; Roles</span>
+            </div>
+            <div class="unauth-meta-row">
+              <span class="unauth-meta-label">Required Access Level:</span>
+              <span class="unauth-meta-val text-danger" id="unauthorizedRequiredPermission">Administrator Privileges</span>
+            </div>
+          </div>
+
+          <div class="unauthorized-actions">
+            <button class="btn btn-primary" onclick="redirectToUserDashboard()">
+              ← Return to My Authorized Dashboard
+            </button>
+            <button class="btn btn-outline" onclick="handleLogout()">
+              🚪 Sign Out / Switch Account
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div><!-- End of #appDashboard -->
+
+  <!-- ==================================================================== -->
+  <!-- MODAL: ADD / EDIT STUDENT RECORD                                     -->
+  <!-- ==================================================================== -->
+  <div id="studentModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Add New Student Record</h3>
+        <button class="close-btn" onclick="closeStudentModal()">✕</button>
+      </div>
+      <form onsubmit="saveStudentRecord(event)">
+        <input type="hidden" id="editStudentId" value="" />
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="stuFullName" class="input-field full-width" placeholder="e.g., Kavya Menon" required />
+          </div>
+          <div class="form-group">
+            <label>Student Email *</label>
+            <input type="email" id="stuEmail" class="input-field full-width" placeholder="kavya.menon@school.edu" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Grade Level</label>
+            <select id="stuGrade" class="input-field full-width">
+              <option value="Grade 9">Grade 9</option>
+              <option value="Grade 10" selected>Grade 10</option>
+              <option value="Grade 11">Grade 11</option>
+              <option value="Grade 12">Grade 12</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Academic Stream</label>
+            <select id="stuStream" class="input-field full-width">
+              <option value="Computer Science">Computer Science</option>
+              <option value="Mathematics">Mathematics</option>
+              <option value="Physics">Physics</option>
+              <option value="Biology">Biology</option>
+              <option value="Commerce">Commerce</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Attendance Percentage (%)</label>
+            <input type="number" id="stuAttendance" class="input-field full-width" min="0" max="100" step="0.5" value="85.0" required />
+          </div>
+          <div class="form-group">
+            <label>Exam Marks (/100)</label>
+            <input type="number" id="stuExam" class="input-field full-width" min="0" max="100" step="0.5" value="78.0" required />
+          </div>
+          <div class="form-group">
+            <label>Assignment Score (/100)</label>
+            <input type="number" id="stuAssign" class="input-field full-width" min="0" max="100" step="0.5" value="82.0" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Weekly Study Hours</label>
+            <input type="number" id="stuStudyHours" class="input-field full-width" min="0" max="50" step="0.5" value="14.0" required />
+          </div>
+          <div class="form-group">
+            <label>Previous GPA (/4.0)</label>
+            <input type="number" id="stuGpa" class="input-field full-width" min="0" max="4.0" step="0.05" value="3.30" required />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" onclick="closeStudentModal()">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save &amp; Predict Performance</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js?v=20261106_3"></script>
+</body>
+</html>

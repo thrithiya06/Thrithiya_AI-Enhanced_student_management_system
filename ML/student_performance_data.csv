@@ -1,0 +1,601 @@
+student_id,grade_level,stream,attendance_percentage,exam_marks,assignment_score,study_hours_per_week,previous_gpa,performance_category
+STU1001,Grade 9,Computer Science,70.3,68.2,72.2,12.5,2.63,Average Performer
+STU1002,Grade 12,Physics,77.9,91.7,93.1,11.4,3.61,High Performer
+STU1003,Grade 9,Biology,76.9,68.5,73.3,12.1,2.71,Average Performer
+STU1004,Grade 12,Physics,76.2,65.8,64.0,8.1,3.08,Average Performer
+STU1005,Grade 11,Mathematics,65.4,33.0,50.1,1.1,1.44,At Risk
+STU1006,Grade 9,Mathematics,81.4,67.2,69.1,9.2,2.36,Average Performer
+STU1007,Grade 9,Biology,44.4,50.5,39.6,4.0,1.88,At Risk
+STU1008,Grade 9,Biology,95.7,90.1,92.5,16.5,3.83,High Performer
+STU1009,Grade 9,Physics,90.1,83.5,94.9,13.3,3.87,High Performer
+STU1010,Grade 11,Mathematics,95.9,90.8,96.5,17.0,4.0,High Performer
+STU1011,Grade 11,Commerce,83.9,92.3,93.5,16.1,3.59,High Performer
+STU1012,Grade 12,Biology,89.9,83.4,91.5,19.5,3.75,High Performer
+STU1013,Grade 10,Computer Science,70.3,45.6,44.9,6.3,1.81,At Risk
+STU1014,Grade 10,Computer Science,35.0,47.1,44.0,4.4,2.06,At Risk
+STU1015,Grade 12,Computer Science,76.9,65.8,76.5,7.4,2.57,Average Performer
+STU1016,Grade 9,Biology,90.7,88.1,88.6,15.3,3.99,High Performer
+STU1017,Grade 9,Biology,90.0,74.6,68.3,8.3,3.02,Average Performer
+STU1018,Grade 11,Biology,69.0,40.5,43.6,5.8,2.5,At Risk
+STU1019,Grade 12,Computer Science,94.6,80.3,86.3,19.3,3.79,High Performer
+STU1020,Grade 12,Computer Science,72.0,70.7,85.0,11.0,2.61,Average Performer
+STU1021,Grade 12,Physics,77.4,69.5,68.8,10.5,3.09,Average Performer
+STU1022,Grade 9,Physics,66.3,42.0,54.5,7.2,1.25,At Risk
+STU1023,Grade 12,Biology,49.1,34.2,20.0,3.4,1.9,At Risk
+STU1024,Grade 10,Commerce,82.2,72.7,73.3,5.3,3.4,Average Performer
+STU1025,Grade 12,Commerce,76.2,72.1,80.4,6.6,3.06,Average Performer
+STU1026,Grade 9,Commerce,85.9,68.8,55.7,9.4,2.9,Average Performer
+STU1027,Grade 9,Mathematics,74.3,71.4,78.4,9.1,2.52,Average Performer
+STU1028,Grade 9,Computer Science,63.7,59.9,50.3,3.4,2.27,At Risk
+STU1029,Grade 12,Mathematics,93.2,96.7,85.7,10.9,3.83,High Performer
+STU1030,Grade 12,Physics,85.1,89.0,88.2,13.9,3.71,High Performer
+STU1031,Grade 9,Commerce,66.3,68.5,66.7,10.2,2.53,Average Performer
+STU1032,Grade 12,Biology,90.8,89.1,87.0,17.3,4.0,High Performer
+STU1033,Grade 10,Computer Science,90.5,83.1,97.0,14.7,3.55,High Performer
+STU1034,Grade 9,Commerce,67.7,63.6,71.5,11.4,3.4,Average Performer
+STU1035,Grade 11,Biology,72.6,57.0,68.1,14.7,2.79,Average Performer
+STU1036,Grade 10,Physics,81.0,78.2,96.7,20.0,3.67,High Performer
+STU1037,Grade 12,Biology,79.4,72.4,68.4,10.2,2.99,Average Performer
+STU1038,Grade 10,Physics,73.3,80.8,75.5,10.2,2.93,Average Performer
+STU1039,Grade 9,Mathematics,88.6,87.2,93.4,14.6,3.58,High Performer
+STU1040,Grade 12,Physics,79.2,70.1,65.0,12.2,2.97,Average Performer
+STU1041,Grade 9,Physics,41.9,33.0,41.3,7.3,2.44,At Risk
+STU1042,Grade 12,Commerce,91.1,91.6,86.4,18.8,3.65,High Performer
+STU1043,Grade 9,Biology,55.6,38.5,67.1,7.1,1.27,At Risk
+STU1044,Grade 11,Commerce,81.6,70.7,64.4,10.0,2.17,Average Performer
+STU1045,Grade 9,Commerce,80.7,75.5,66.5,10.5,2.97,Average Performer
+STU1046,Grade 10,Physics,96.8,83.1,85.7,20.1,3.29,High Performer
+STU1047,Grade 9,Biology,89.5,86.0,85.6,15.9,3.95,High Performer
+STU1048,Grade 11,Biology,45.0,36.4,44.6,5.9,1.92,At Risk
+STU1049,Grade 9,Physics,93.4,86.3,100.0,17.2,3.61,High Performer
+STU1050,Grade 10,Biology,75.0,36.7,39.6,3.8,1.16,At Risk
+STU1051,Grade 10,Physics,92.7,97.3,93.8,14.3,3.52,High Performer
+STU1052,Grade 10,Physics,46.1,60.5,59.8,4.1,1.3,At Risk
+STU1053,Grade 9,Commerce,57.0,55.1,32.1,3.8,1.9,At Risk
+STU1054,Grade 10,Computer Science,53.9,49.6,37.3,4.7,1.94,At Risk
+STU1055,Grade 11,Mathematics,67.8,74.9,72.7,8.1,3.27,Average Performer
+STU1056,Grade 10,Physics,75.0,59.8,45.5,6.9,2.13,Average Performer
+STU1057,Grade 10,Computer Science,96.3,75.4,83.1,9.9,3.65,High Performer
+STU1058,Grade 9,Mathematics,72.7,31.6,31.0,4.9,2.03,At Risk
+STU1059,Grade 11,Physics,84.5,90.0,90.8,13.2,3.6,High Performer
+STU1060,Grade 10,Commerce,77.5,68.5,74.9,8.7,2.42,Average Performer
+STU1061,Grade 10,Physics,64.1,69.6,60.3,7.1,2.79,Average Performer
+STU1062,Grade 11,Mathematics,57.0,42.0,54.1,6.5,1.71,At Risk
+STU1063,Grade 12,Commerce,87.7,67.8,73.2,8.0,2.94,Average Performer
+STU1064,Grade 9,Mathematics,47.5,29.1,50.9,4.0,1.99,At Risk
+STU1065,Grade 12,Mathematics,72.8,57.6,52.6,9.0,2.71,Average Performer
+STU1066,Grade 11,Physics,85.9,79.9,57.8,7.2,2.87,Average Performer
+STU1067,Grade 11,Computer Science,45.4,49.1,41.5,4.0,1.69,At Risk
+STU1068,Grade 9,Physics,78.5,90.1,91.0,15.7,3.75,High Performer
+STU1069,Grade 12,Computer Science,60.6,60.0,60.4,4.8,1.58,At Risk
+STU1070,Grade 11,Computer Science,82.9,71.3,70.1,7.8,2.74,Average Performer
+STU1071,Grade 11,Commerce,89.4,52.4,58.8,10.6,2.63,Average Performer
+STU1072,Grade 9,Physics,90.6,79.9,95.4,17.4,3.59,High Performer
+STU1073,Grade 10,Physics,62.4,58.2,46.8,5.2,1.69,At Risk
+STU1074,Grade 12,Physics,93.7,92.2,78.0,17.1,3.65,High Performer
+STU1075,Grade 9,Physics,63.0,76.6,55.1,12.5,3.01,Average Performer
+STU1076,Grade 11,Biology,65.8,60.6,77.3,12.7,3.31,Average Performer
+STU1077,Grade 9,Physics,65.5,53.1,43.0,5.8,2.13,At Risk
+STU1078,Grade 12,Commerce,77.5,59.4,63.8,4.5,2.82,Average Performer
+STU1079,Grade 11,Commerce,85.5,62.7,70.2,9.7,3.31,Average Performer
+STU1080,Grade 10,Commerce,57.0,46.9,43.9,2.1,2.18,At Risk
+STU1081,Grade 11,Mathematics,89.7,83.4,92.2,20.7,3.94,High Performer
+STU1082,Grade 10,Physics,89.4,83.2,87.0,14.7,3.61,High Performer
+STU1083,Grade 11,Mathematics,73.5,65.1,78.6,8.5,3.06,Average Performer
+STU1084,Grade 9,Biology,82.0,65.7,66.5,10.2,2.74,Average Performer
+STU1085,Grade 12,Commerce,75.6,70.9,84.8,12.8,2.72,Average Performer
+STU1086,Grade 10,Commerce,85.7,79.3,82.2,10.3,3.59,High Performer
+STU1087,Grade 10,Biology,83.5,63.2,56.8,11.8,2.87,Average Performer
+STU1088,Grade 10,Mathematics,86.6,65.9,67.6,8.2,2.83,Average Performer
+STU1089,Grade 11,Physics,70.7,45.1,45.4,7.0,1.33,At Risk
+STU1090,Grade 11,Physics,66.7,73.1,77.7,10.4,3.31,Average Performer
+STU1091,Grade 12,Commerce,42.8,35.9,50.3,3.6,2.14,At Risk
+STU1092,Grade 11,Biology,70.3,52.6,50.3,6.5,2.25,At Risk
+STU1093,Grade 10,Physics,68.7,38.0,57.5,4.3,1.78,At Risk
+STU1094,Grade 11,Biology,55.0,56.1,68.0,6.3,1.68,At Risk
+STU1095,Grade 9,Mathematics,92.5,89.7,93.8,17.6,3.97,High Performer
+STU1096,Grade 11,Mathematics,83.2,69.3,72.0,12.5,3.3,Average Performer
+STU1097,Grade 11,Commerce,41.4,32.5,41.8,5.1,2.08,At Risk
+STU1098,Grade 11,Mathematics,73.3,56.2,62.6,6.6,2.51,Average Performer
+STU1099,Grade 11,Commerce,66.5,65.1,60.1,10.4,2.87,Average Performer
+STU1100,Grade 12,Mathematics,88.6,99.8,82.7,12.0,4.0,High Performer
+STU1101,Grade 9,Commerce,82.9,61.8,71.7,14.9,3.01,Average Performer
+STU1102,Grade 10,Commerce,74.3,70.4,57.8,9.9,3.05,Average Performer
+STU1103,Grade 11,Computer Science,75.8,64.9,80.9,9.1,3.21,Average Performer
+STU1104,Grade 11,Biology,82.4,51.9,78.2,9.9,2.1,Average Performer
+STU1105,Grade 12,Mathematics,78.1,75.7,79.8,12.1,2.1,Average Performer
+STU1106,Grade 12,Biology,91.4,92.4,86.4,20.2,4.0,High Performer
+STU1107,Grade 10,Mathematics,54.0,57.1,63.8,4.0,1.75,At Risk
+STU1108,Grade 12,Physics,81.3,78.8,83.6,18.0,3.67,Average Performer
+STU1109,Grade 9,Computer Science,56.7,38.1,43.2,6.2,1.86,At Risk
+STU1110,Grade 9,Commerce,62.2,48.6,35.5,6.1,2.5,At Risk
+STU1111,Grade 11,Biology,81.8,100.0,100.0,14.0,3.25,High Performer
+STU1112,Grade 10,Physics,76.6,64.7,71.0,10.6,2.51,Average Performer
+STU1113,Grade 9,Physics,72.0,65.9,75.6,7.3,2.1,Average Performer
+STU1114,Grade 12,Biology,69.9,33.8,31.6,5.9,1.98,At Risk
+STU1115,Grade 10,Biology,61.7,50.4,53.0,6.7,2.25,At Risk
+STU1116,Grade 9,Biology,89.1,81.0,85.6,17.5,3.78,High Performer
+STU1117,Grade 12,Commerce,95.1,77.1,89.1,16.3,3.85,High Performer
+STU1118,Grade 10,Commerce,78.6,63.2,74.3,10.1,3.16,Average Performer
+STU1119,Grade 10,Computer Science,91.9,88.5,88.1,14.8,3.63,High Performer
+STU1120,Grade 11,Mathematics,100.0,81.6,80.5,20.1,3.93,High Performer
+STU1121,Grade 12,Mathematics,90.4,78.7,89.4,19.5,3.59,High Performer
+STU1122,Grade 10,Commerce,74.1,63.5,55.2,8.6,3.15,Average Performer
+STU1123,Grade 9,Computer Science,93.0,90.1,83.2,23.7,3.46,High Performer
+STU1124,Grade 12,Biology,90.2,78.9,87.1,16.1,3.57,High Performer
+STU1125,Grade 12,Commerce,56.5,31.9,33.7,6.2,1.38,At Risk
+STU1126,Grade 10,Physics,87.8,92.0,87.6,15.9,3.67,High Performer
+STU1127,Grade 9,Biology,79.2,69.4,69.8,8.6,2.72,Average Performer
+STU1128,Grade 9,Commerce,75.7,66.2,71.7,4.9,2.73,Average Performer
+STU1129,Grade 11,Biology,86.0,84.3,98.0,17.9,3.59,High Performer
+STU1130,Grade 10,Biology,98.0,91.5,89.3,14.1,3.84,High Performer
+STU1131,Grade 9,Biology,67.4,39.2,61.2,5.4,2.5,At Risk
+STU1132,Grade 11,Physics,73.1,62.6,67.4,11.1,2.96,Average Performer
+STU1133,Grade 10,Computer Science,93.5,74.0,84.8,16.0,3.43,High Performer
+STU1134,Grade 10,Computer Science,68.2,41.5,61.8,6.5,1.91,At Risk
+STU1135,Grade 11,Mathematics,74.5,66.5,82.5,6.1,3.2,Average Performer
+STU1136,Grade 10,Biology,50.0,31.7,41.3,1.0,1.73,At Risk
+STU1137,Grade 11,Computer Science,53.0,38.0,47.7,7.3,2.09,At Risk
+STU1138,Grade 12,Commerce,78.6,61.0,63.0,5.9,3.32,Average Performer
+STU1139,Grade 9,Computer Science,93.2,84.2,79.4,14.0,4.0,High Performer
+STU1140,Grade 11,Commerce,80.5,66.8,64.1,6.7,3.22,Average Performer
+STU1141,Grade 12,Mathematics,81.2,72.8,78.8,9.6,3.28,High Performer
+STU1142,Grade 11,Commerce,55.1,39.9,49.5,4.0,1.68,At Risk
+STU1143,Grade 11,Mathematics,99.6,90.6,86.6,9.0,3.39,High Performer
+STU1144,Grade 11,Commerce,85.7,86.6,89.3,16.4,3.62,High Performer
+STU1145,Grade 10,Mathematics,75.9,67.5,77.0,11.2,2.85,Average Performer
+STU1146,Grade 9,Commerce,78.2,73.4,78.8,13.0,2.99,Average Performer
+STU1147,Grade 11,Computer Science,71.1,62.9,57.1,12.3,2.7,Average Performer
+STU1148,Grade 9,Computer Science,97.1,90.2,88.4,18.3,3.86,High Performer
+STU1149,Grade 12,Computer Science,97.7,95.5,78.9,19.2,4.0,High Performer
+STU1150,Grade 9,Mathematics,77.3,64.4,73.6,7.4,2.8,Average Performer
+STU1151,Grade 10,Mathematics,58.8,33.4,46.5,1.7,2.26,At Risk
+STU1152,Grade 12,Commerce,84.9,66.6,77.3,9.6,2.44,Average Performer
+STU1153,Grade 12,Physics,74.2,63.0,73.7,15.9,2.96,Average Performer
+STU1154,Grade 11,Biology,78.5,62.6,72.5,9.8,2.83,Average Performer
+STU1155,Grade 9,Biology,100.0,87.3,89.8,13.2,3.98,High Performer
+STU1156,Grade 9,Mathematics,93.4,86.8,95.0,17.2,3.64,High Performer
+STU1157,Grade 12,Physics,94.7,84.5,90.6,20.5,3.53,High Performer
+STU1158,Grade 9,Physics,67.3,49.1,42.3,5.9,1.5,At Risk
+STU1159,Grade 11,Mathematics,75.0,27.0,42.5,3.1,1.65,At Risk
+STU1160,Grade 10,Commerce,88.3,87.0,86.8,13.9,4.0,High Performer
+STU1161,Grade 11,Computer Science,80.4,77.4,67.0,9.5,2.63,Average Performer
+STU1162,Grade 12,Mathematics,84.4,64.5,65.8,10.5,2.4,Average Performer
+STU1163,Grade 12,Biology,75.5,55.2,58.0,6.7,2.8,Average Performer
+STU1164,Grade 11,Biology,91.6,88.3,85.6,17.6,3.39,High Performer
+STU1165,Grade 9,Biology,96.5,89.7,83.5,15.1,3.94,High Performer
+STU1166,Grade 10,Biology,78.2,63.8,71.1,9.6,3.01,Average Performer
+STU1167,Grade 12,Mathematics,87.1,78.0,79.8,17.5,3.48,Average Performer
+STU1168,Grade 10,Physics,77.0,71.9,70.7,9.8,3.08,Average Performer
+STU1169,Grade 12,Mathematics,53.4,41.9,36.1,4.3,1.54,At Risk
+STU1170,Grade 11,Physics,75.6,67.4,88.0,9.2,2.6,Average Performer
+STU1171,Grade 10,Biology,74.8,59.1,74.1,10.1,2.26,Average Performer
+STU1172,Grade 11,Commerce,78.7,60.4,74.3,6.8,2.51,Average Performer
+STU1173,Grade 11,Biology,51.8,43.4,42.4,4.2,1.77,At Risk
+STU1174,Grade 10,Mathematics,69.4,70.4,64.1,8.2,2.95,Average Performer
+STU1175,Grade 9,Commerce,90.4,91.9,86.5,12.5,3.94,High Performer
+STU1176,Grade 10,Commerce,76.8,64.8,66.9,10.0,3.06,Average Performer
+STU1177,Grade 11,Commerce,90.9,89.5,89.6,13.1,3.94,High Performer
+STU1178,Grade 10,Mathematics,74.3,59.8,68.6,14.3,2.39,Average Performer
+STU1179,Grade 10,Biology,52.0,53.4,41.9,8.7,2.14,At Risk
+STU1180,Grade 11,Commerce,57.8,55.8,38.5,1.0,2.03,At Risk
+STU1181,Grade 9,Physics,91.4,96.3,87.9,16.3,3.75,High Performer
+STU1182,Grade 12,Physics,87.0,93.8,84.1,12.0,3.84,High Performer
+STU1183,Grade 10,Mathematics,92.4,81.8,85.1,18.6,3.82,High Performer
+STU1184,Grade 11,Mathematics,86.7,80.7,93.8,15.8,3.54,High Performer
+STU1185,Grade 12,Mathematics,86.2,69.6,74.3,12.7,2.69,Average Performer
+STU1186,Grade 10,Computer Science,85.8,74.2,99.3,12.7,3.66,High Performer
+STU1187,Grade 12,Biology,82.2,61.9,68.7,10.7,2.73,Average Performer
+STU1188,Grade 9,Biology,96.6,81.2,90.5,10.8,3.59,High Performer
+STU1189,Grade 12,Physics,58.3,30.6,52.9,6.4,2.5,At Risk
+STU1190,Grade 10,Mathematics,100.0,89.7,90.6,18.7,3.58,High Performer
+STU1191,Grade 12,Physics,95.1,80.4,95.4,14.7,3.75,High Performer
+STU1192,Grade 10,Commerce,97.0,82.3,88.3,16.0,3.54,High Performer
+STU1193,Grade 12,Physics,71.7,62.9,75.8,9.1,3.32,Average Performer
+STU1194,Grade 11,Commerce,89.0,83.5,81.8,11.0,3.71,High Performer
+STU1195,Grade 12,Physics,88.2,79.2,83.0,12.4,2.61,High Performer
+STU1196,Grade 12,Computer Science,83.7,61.5,77.6,11.7,2.1,Average Performer
+STU1197,Grade 12,Biology,76.5,65.1,82.1,11.6,2.49,Average Performer
+STU1198,Grade 9,Biology,56.0,35.4,44.3,7.2,2.5,At Risk
+STU1199,Grade 11,Commerce,77.8,53.6,72.6,9.6,2.66,Average Performer
+STU1200,Grade 9,Computer Science,62.6,39.2,36.3,1.0,1.89,At Risk
+STU1201,Grade 10,Mathematics,89.6,80.0,88.7,18.4,3.51,High Performer
+STU1202,Grade 9,Physics,89.5,95.4,86.4,16.0,3.72,High Performer
+STU1203,Grade 12,Computer Science,92.2,86.5,92.5,16.3,3.68,High Performer
+STU1204,Grade 9,Computer Science,72.0,70.3,59.8,7.3,2.62,Average Performer
+STU1205,Grade 9,Mathematics,75.2,67.1,73.0,14.5,2.78,Average Performer
+STU1206,Grade 12,Biology,88.8,98.1,97.8,12.9,3.56,High Performer
+STU1207,Grade 11,Commerce,64.2,65.7,71.0,12.7,3.04,Average Performer
+STU1208,Grade 10,Computer Science,74.0,61.2,70.7,11.6,2.91,Average Performer
+STU1209,Grade 11,Mathematics,84.6,80.5,95.3,14.6,3.54,High Performer
+STU1210,Grade 9,Mathematics,84.2,84.4,95.4,13.9,3.51,High Performer
+STU1211,Grade 12,Computer Science,95.9,89.9,93.2,14.7,3.65,High Performer
+STU1212,Grade 10,Physics,76.4,63.7,76.3,11.4,3.1,Average Performer
+STU1213,Grade 10,Mathematics,58.2,56.7,47.2,5.9,1.53,At Risk
+STU1214,Grade 9,Biology,84.1,82.0,74.6,10.8,2.86,High Performer
+STU1215,Grade 12,Computer Science,59.5,55.9,37.9,7.3,2.36,At Risk
+STU1216,Grade 10,Computer Science,84.8,65.8,62.0,8.7,3.05,Average Performer
+STU1217,Grade 10,Computer Science,89.0,80.5,97.1,15.0,3.94,High Performer
+STU1218,Grade 12,Biology,61.6,43.8,39.0,5.6,1.49,At Risk
+STU1219,Grade 11,Commerce,79.8,59.0,68.2,8.5,2.7,Average Performer
+STU1220,Grade 9,Physics,96.1,78.1,92.6,18.0,3.46,High Performer
+STU1221,Grade 11,Physics,89.1,79.2,82.4,14.3,3.51,High Performer
+STU1222,Grade 9,Biology,75.7,69.0,66.5,11.9,2.86,Average Performer
+STU1223,Grade 9,Biology,95.4,82.8,92.3,14.8,3.77,High Performer
+STU1224,Grade 12,Physics,81.6,84.2,81.0,18.3,3.91,High Performer
+STU1225,Grade 10,Biology,61.9,52.1,57.0,5.4,2.16,At Risk
+STU1226,Grade 9,Mathematics,72.6,66.3,72.8,12.9,2.88,Average Performer
+STU1227,Grade 9,Physics,63.9,62.0,29.9,3.6,2.42,At Risk
+STU1228,Grade 11,Biology,75.0,34.0,60.2,8.5,1.54,At Risk
+STU1229,Grade 9,Computer Science,89.7,72.0,91.1,16.4,4.0,High Performer
+STU1230,Grade 9,Computer Science,91.5,83.2,88.0,16.9,3.2,High Performer
+STU1231,Grade 9,Physics,61.9,55.9,88.0,8.2,3.15,At Risk
+STU1232,Grade 9,Computer Science,55.2,27.9,33.5,4.4,1.72,At Risk
+STU1233,Grade 12,Physics,65.6,38.8,58.4,5.2,1.75,At Risk
+STU1234,Grade 9,Commerce,94.8,85.5,87.2,12.6,3.82,High Performer
+STU1235,Grade 12,Computer Science,85.0,92.2,92.4,17.3,3.62,High Performer
+STU1236,Grade 11,Commerce,71.7,63.9,82.2,8.8,2.95,Average Performer
+STU1237,Grade 11,Commerce,84.1,53.9,71.7,11.9,2.91,Average Performer
+STU1238,Grade 10,Commerce,58.5,37.3,31.0,3.7,2.5,At Risk
+STU1239,Grade 10,Biology,81.2,90.4,93.3,19.9,3.79,High Performer
+STU1240,Grade 12,Biology,71.3,58.3,67.9,13.6,2.96,Average Performer
+STU1241,Grade 9,Mathematics,41.6,37.8,29.6,7.3,2.45,At Risk
+STU1242,Grade 11,Physics,85.5,84.7,87.5,18.3,3.96,High Performer
+STU1243,Grade 9,Mathematics,83.7,57.7,57.0,13.2,3.37,Average Performer
+STU1244,Grade 10,Physics,77.0,62.7,69.2,11.0,2.47,Average Performer
+STU1245,Grade 10,Biology,85.5,85.8,86.9,19.2,3.61,High Performer
+STU1246,Grade 9,Commerce,50.2,44.9,37.2,5.7,2.5,At Risk
+STU1247,Grade 12,Commerce,41.8,39.1,40.1,3.8,1.84,At Risk
+STU1248,Grade 11,Biology,40.2,50.7,37.3,5.5,2.5,At Risk
+STU1249,Grade 9,Commerce,83.6,79.7,60.2,11.2,2.66,Average Performer
+STU1250,Grade 12,Commerce,78.5,69.3,78.7,10.2,2.89,Average Performer
+STU1251,Grade 11,Mathematics,63.6,40.7,51.8,4.9,2.29,At Risk
+STU1252,Grade 9,Physics,92.0,72.7,86.7,7.1,2.73,High Performer
+STU1253,Grade 11,Computer Science,38.2,28.6,63.2,8.4,1.86,At Risk
+STU1254,Grade 10,Commerce,85.9,81.2,83.5,13.5,3.84,High Performer
+STU1255,Grade 11,Computer Science,91.4,92.5,96.1,19.9,3.59,High Performer
+STU1256,Grade 11,Computer Science,68.9,31.0,49.8,5.3,1.68,At Risk
+STU1257,Grade 9,Commerce,82.8,58.1,86.9,12.0,3.32,Average Performer
+STU1258,Grade 12,Biology,93.0,90.8,88.3,11.1,3.79,High Performer
+STU1259,Grade 11,Computer Science,43.7,37.2,43.3,3.6,1.92,At Risk
+STU1260,Grade 10,Mathematics,74.6,56.3,64.4,11.5,3.0,Average Performer
+STU1261,Grade 11,Biology,75.0,51.4,22.8,8.6,1.63,At Risk
+STU1262,Grade 11,Computer Science,87.3,91.3,79.8,15.9,3.77,High Performer
+STU1263,Grade 11,Computer Science,73.2,66.1,77.6,7.4,2.54,Average Performer
+STU1264,Grade 9,Biology,81.4,62.6,78.2,8.3,2.75,Average Performer
+STU1265,Grade 11,Commerce,81.4,66.8,73.7,12.3,2.68,Average Performer
+STU1266,Grade 11,Biology,87.7,83.6,91.0,16.5,3.66,High Performer
+STU1267,Grade 12,Physics,58.0,35.3,57.8,4.4,1.55,At Risk
+STU1268,Grade 12,Computer Science,84.4,63.8,66.8,11.2,2.69,Average Performer
+STU1269,Grade 9,Biology,64.1,42.5,51.7,3.8,1.78,At Risk
+STU1270,Grade 10,Commerce,91.6,84.1,91.6,17.8,3.51,High Performer
+STU1271,Grade 12,Commerce,75.6,59.0,50.0,9.5,3.4,Average Performer
+STU1272,Grade 12,Biology,77.1,69.8,60.6,12.8,3.01,Average Performer
+STU1273,Grade 12,Computer Science,64.1,49.3,44.5,3.9,1.94,At Risk
+STU1274,Grade 10,Physics,78.0,66.4,71.4,10.6,2.73,Average Performer
+STU1275,Grade 11,Biology,90.5,76.1,88.1,21.0,3.7,High Performer
+STU1276,Grade 11,Physics,81.0,59.9,76.7,10.6,2.66,Average Performer
+STU1277,Grade 9,Computer Science,66.1,44.5,52.4,2.9,2.34,At Risk
+STU1278,Grade 10,Physics,79.7,67.4,57.4,10.0,2.77,Average Performer
+STU1279,Grade 11,Physics,79.7,65.0,70.9,11.0,2.41,Average Performer
+STU1280,Grade 9,Mathematics,83.9,84.4,86.9,17.8,3.38,High Performer
+STU1281,Grade 12,Biology,78.1,61.4,73.4,10.0,2.61,Average Performer
+STU1282,Grade 9,Commerce,98.0,93.1,90.2,12.4,3.7,High Performer
+STU1283,Grade 10,Physics,94.1,84.8,92.1,12.2,3.56,High Performer
+STU1284,Grade 12,Commerce,88.2,77.3,100.0,11.6,4.0,High Performer
+STU1285,Grade 9,Mathematics,90.6,82.0,92.9,11.7,3.33,High Performer
+STU1286,Grade 12,Physics,50.8,50.7,37.1,6.4,2.49,At Risk
+STU1287,Grade 11,Mathematics,82.6,62.7,68.3,7.2,3.23,Average Performer
+STU1288,Grade 10,Computer Science,45.2,45.9,39.4,2.9,1.75,At Risk
+STU1289,Grade 12,Mathematics,81.1,63.4,62.8,9.8,3.07,Average Performer
+STU1290,Grade 9,Computer Science,35.0,55.2,46.3,6.3,2.48,At Risk
+STU1291,Grade 12,Physics,97.8,80.9,86.1,14.2,3.69,High Performer
+STU1292,Grade 10,Mathematics,88.0,80.2,93.1,20.0,4.0,High Performer
+STU1293,Grade 10,Commerce,52.9,50.6,41.8,4.2,1.42,At Risk
+STU1294,Grade 12,Mathematics,74.9,58.7,82.0,8.7,2.28,Average Performer
+STU1295,Grade 11,Computer Science,79.9,65.0,62.6,10.8,3.24,Average Performer
+STU1296,Grade 10,Physics,90.8,88.7,87.2,14.9,3.62,High Performer
+STU1297,Grade 12,Commerce,89.2,83.2,84.3,17.4,3.76,High Performer
+STU1298,Grade 11,Physics,36.5,43.3,52.5,3.9,1.65,At Risk
+STU1299,Grade 9,Physics,57.5,48.1,55.7,3.0,1.97,At Risk
+STU1300,Grade 12,Mathematics,75.9,52.4,73.4,9.2,2.97,Average Performer
+STU1301,Grade 11,Physics,67.5,49.6,54.8,2.3,2.32,At Risk
+STU1302,Grade 9,Computer Science,89.2,86.9,80.1,17.2,3.49,High Performer
+STU1303,Grade 10,Commerce,78.6,72.6,64.2,6.8,2.73,Average Performer
+STU1304,Grade 9,Biology,88.5,78.5,86.2,17.0,3.83,High Performer
+STU1305,Grade 10,Biology,88.5,76.0,82.4,16.2,4.0,High Performer
+STU1306,Grade 12,Mathematics,70.4,54.4,63.4,8.3,2.28,Average Performer
+STU1307,Grade 11,Mathematics,78.7,58.5,69.1,8.2,2.68,Average Performer
+STU1308,Grade 12,Mathematics,95.1,79.1,93.1,20.6,3.48,High Performer
+STU1309,Grade 12,Computer Science,63.0,47.1,51.9,2.3,2.27,At Risk
+STU1310,Grade 10,Computer Science,83.3,89.1,91.9,15.8,3.92,High Performer
+STU1311,Grade 11,Mathematics,72.0,74.2,72.8,10.7,2.82,Average Performer
+STU1312,Grade 9,Biology,60.4,30.3,60.2,7.1,2.11,At Risk
+STU1313,Grade 11,Mathematics,87.1,81.9,84.4,13.5,3.69,High Performer
+STU1314,Grade 11,Commerce,66.7,74.9,76.1,9.2,2.76,Average Performer
+STU1315,Grade 11,Computer Science,61.0,21.6,57.8,3.5,1.42,At Risk
+STU1316,Grade 10,Biology,88.9,94.2,90.7,18.7,3.7,High Performer
+STU1317,Grade 10,Commerce,89.0,94.4,96.5,16.0,3.44,High Performer
+STU1318,Grade 12,Commerce,82.9,59.0,69.8,9.6,3.25,Average Performer
+STU1319,Grade 9,Commerce,81.9,69.8,80.9,9.4,3.36,Average Performer
+STU1320,Grade 10,Computer Science,74.0,70.0,74.5,11.5,2.38,Average Performer
+STU1321,Grade 12,Physics,88.6,92.2,96.2,16.3,3.64,High Performer
+STU1322,Grade 11,Commerce,63.1,58.5,63.9,13.7,2.1,Average Performer
+STU1323,Grade 12,Mathematics,77.7,78.2,67.8,11.1,2.57,Average Performer
+STU1324,Grade 12,Physics,68.5,70.2,68.8,8.5,2.58,Average Performer
+STU1325,Grade 10,Mathematics,67.5,52.8,85.0,11.0,2.54,Average Performer
+STU1326,Grade 9,Mathematics,79.0,72.5,61.9,10.2,2.52,Average Performer
+STU1327,Grade 11,Commerce,78.8,63.0,78.7,11.8,3.11,Average Performer
+STU1328,Grade 12,Computer Science,75.4,68.5,75.1,10.9,3.07,Average Performer
+STU1329,Grade 11,Mathematics,75.4,68.4,66.9,8.3,3.11,Average Performer
+STU1330,Grade 12,Biology,75.0,65.9,84.1,7.3,2.4,Average Performer
+STU1331,Grade 10,Physics,61.2,44.3,55.9,1.0,1.64,At Risk
+STU1332,Grade 10,Computer Science,68.3,56.2,69.0,9.0,2.75,Average Performer
+STU1333,Grade 10,Mathematics,72.4,67.7,56.7,14.5,3.16,Average Performer
+STU1334,Grade 12,Physics,72.2,76.5,60.1,13.3,2.47,Average Performer
+STU1335,Grade 11,Physics,80.2,68.9,82.7,10.6,2.58,Average Performer
+STU1336,Grade 10,Mathematics,96.2,87.7,91.0,18.0,3.78,High Performer
+STU1337,Grade 11,Physics,81.9,73.6,88.6,17.6,4.0,High Performer
+STU1338,Grade 10,Mathematics,69.9,59.7,74.8,7.6,2.94,Average Performer
+STU1339,Grade 12,Computer Science,80.3,70.4,64.4,11.5,2.88,Average Performer
+STU1340,Grade 11,Commerce,79.1,55.0,70.8,9.3,3.0,Average Performer
+STU1341,Grade 12,Commerce,73.0,67.9,76.0,11.5,3.4,Average Performer
+STU1342,Grade 10,Physics,89.5,92.6,83.8,19.3,3.71,High Performer
+STU1343,Grade 10,Mathematics,42.2,30.3,41.3,4.7,2.37,At Risk
+STU1344,Grade 11,Physics,99.3,97.2,87.4,18.9,3.98,High Performer
+STU1345,Grade 12,Physics,75.2,48.0,69.0,12.8,2.8,At Risk
+STU1346,Grade 10,Mathematics,66.4,40.8,42.8,5.3,1.96,At Risk
+STU1347,Grade 9,Commerce,81.5,70.2,59.3,9.0,2.83,Average Performer
+STU1348,Grade 12,Mathematics,59.5,40.4,28.1,1.0,2.11,At Risk
+STU1349,Grade 12,Physics,78.4,57.9,73.1,9.5,3.33,Average Performer
+STU1350,Grade 9,Physics,90.6,83.3,90.0,13.7,3.47,High Performer
+STU1351,Grade 11,Computer Science,63.7,36.8,57.0,3.7,1.99,At Risk
+STU1352,Grade 10,Mathematics,73.9,64.6,68.4,8.1,2.75,Average Performer
+STU1353,Grade 12,Biology,97.2,72.0,86.9,14.5,3.45,High Performer
+STU1354,Grade 10,Physics,45.3,32.3,56.5,8.0,1.87,At Risk
+STU1355,Grade 9,Mathematics,91.6,85.4,90.6,15.9,4.0,High Performer
+STU1356,Grade 11,Commerce,80.3,77.5,79.0,11.7,2.68,High Performer
+STU1357,Grade 12,Physics,55.5,51.6,47.5,2.2,1.88,At Risk
+STU1358,Grade 12,Commerce,78.2,64.2,73.0,8.2,2.93,Average Performer
+STU1359,Grade 12,Computer Science,58.4,56.1,48.9,8.5,1.81,At Risk
+STU1360,Grade 10,Mathematics,73.0,63.2,68.3,10.6,2.79,Average Performer
+STU1361,Grade 10,Physics,70.4,60.9,27.6,6.9,1.66,At Risk
+STU1362,Grade 12,Biology,69.1,36.1,29.5,6.7,1.95,At Risk
+STU1363,Grade 11,Commerce,92.5,88.3,95.8,18.1,3.67,High Performer
+STU1364,Grade 9,Biology,95.1,85.8,85.7,13.8,3.69,High Performer
+STU1365,Grade 9,Physics,76.7,57.5,85.5,6.5,3.15,Average Performer
+STU1366,Grade 11,Commerce,88.0,79.3,100.0,16.7,3.7,High Performer
+STU1367,Grade 11,Biology,91.3,82.9,95.0,15.3,3.39,High Performer
+STU1368,Grade 10,Physics,78.5,59.7,63.5,8.6,3.17,Average Performer
+STU1369,Grade 10,Mathematics,79.0,62.9,76.0,7.2,3.02,Average Performer
+STU1370,Grade 9,Physics,88.8,95.4,87.8,14.6,3.37,High Performer
+STU1371,Grade 10,Commerce,91.6,83.6,97.5,19.2,3.58,High Performer
+STU1372,Grade 11,Biology,50.0,52.6,56.8,7.9,1.69,At Risk
+STU1373,Grade 12,Commerce,96.0,83.2,92.2,15.4,3.76,High Performer
+STU1374,Grade 10,Physics,67.1,66.1,86.6,9.1,3.05,Average Performer
+STU1375,Grade 11,Mathematics,63.1,50.3,54.4,2.8,1.3,At Risk
+STU1376,Grade 10,Commerce,55.6,49.3,37.0,6.8,1.72,At Risk
+STU1377,Grade 10,Computer Science,78.4,78.0,69.5,5.4,3.03,Average Performer
+STU1378,Grade 10,Commerce,91.6,79.9,87.6,18.1,3.87,High Performer
+STU1379,Grade 9,Mathematics,75.0,51.3,45.8,6.7,2.06,At Risk
+STU1380,Grade 12,Mathematics,70.8,65.3,71.2,8.3,2.93,Average Performer
+STU1381,Grade 10,Biology,61.5,58.3,43.4,1.9,1.66,At Risk
+STU1382,Grade 10,Commerce,83.5,86.8,89.1,16.6,3.78,High Performer
+STU1383,Grade 12,Commerce,74.1,68.9,70.6,8.4,2.88,Average Performer
+STU1384,Grade 9,Physics,53.0,32.3,52.8,5.9,1.62,At Risk
+STU1385,Grade 10,Physics,88.3,87.4,98.2,11.7,3.66,High Performer
+STU1386,Grade 11,Physics,77.4,69.1,67.3,10.4,2.51,Average Performer
+STU1387,Grade 11,Physics,96.2,94.1,92.7,12.7,3.57,High Performer
+STU1388,Grade 10,Biology,72.4,40.8,68.0,8.9,1.58,At Risk
+STU1389,Grade 11,Physics,74.4,62.2,84.8,10.4,2.71,Average Performer
+STU1390,Grade 12,Physics,95.5,83.0,88.7,14.1,3.4,High Performer
+STU1391,Grade 11,Commerce,89.9,85.5,86.6,20.0,3.89,High Performer
+STU1392,Grade 9,Commerce,92.3,83.8,74.8,16.1,3.76,High Performer
+STU1393,Grade 11,Biology,61.0,41.7,60.5,5.5,2.25,At Risk
+STU1394,Grade 11,Physics,93.3,83.8,87.8,19.9,3.64,High Performer
+STU1395,Grade 12,Computer Science,75.9,56.5,55.8,8.4,2.74,Average Performer
+STU1396,Grade 11,Computer Science,89.5,78.7,90.9,16.8,3.66,High Performer
+STU1397,Grade 10,Mathematics,88.7,80.3,88.8,15.8,3.48,High Performer
+STU1398,Grade 10,Computer Science,52.7,43.0,48.8,4.0,1.77,At Risk
+STU1399,Grade 11,Physics,57.2,43.7,30.7,8.0,1.91,At Risk
+STU1400,Grade 10,Physics,79.8,64.1,76.8,4.7,2.77,Average Performer
+STU1401,Grade 10,Mathematics,51.6,37.6,46.9,3.2,2.19,At Risk
+STU1402,Grade 9,Mathematics,79.2,69.6,69.0,14.4,2.95,Average Performer
+STU1403,Grade 12,Mathematics,93.6,84.4,97.4,17.0,3.49,High Performer
+STU1404,Grade 10,Biology,90.5,83.5,84.3,17.8,3.44,High Performer
+STU1405,Grade 9,Biology,49.0,37.2,33.3,4.0,2.24,At Risk
+STU1406,Grade 11,Biology,91.6,83.8,84.8,16.2,3.69,High Performer
+STU1407,Grade 10,Physics,63.4,54.0,58.5,5.4,1.8,At Risk
+STU1408,Grade 11,Commerce,66.0,60.5,79.2,10.5,3.08,Average Performer
+STU1409,Grade 10,Physics,81.0,60.9,74.7,9.0,2.66,Average Performer
+STU1410,Grade 9,Mathematics,86.7,72.4,56.2,14.6,3.08,Average Performer
+STU1411,Grade 11,Physics,80.7,56.8,63.5,11.8,3.12,Average Performer
+STU1412,Grade 12,Computer Science,75.3,51.2,68.3,11.3,2.7,Average Performer
+STU1413,Grade 11,Computer Science,91.4,84.4,96.2,9.4,3.59,High Performer
+STU1414,Grade 10,Mathematics,72.6,61.6,40.3,5.0,1.97,At Risk
+STU1415,Grade 12,Computer Science,48.4,41.5,38.0,7.1,2.5,At Risk
+STU1416,Grade 9,Biology,92.9,92.6,81.3,17.5,3.65,High Performer
+STU1417,Grade 9,Commerce,90.2,79.7,89.4,15.4,3.68,High Performer
+STU1418,Grade 10,Commerce,45.9,52.3,54.4,4.3,1.5,At Risk
+STU1419,Grade 12,Physics,63.5,62.0,49.0,3.3,2.4,At Risk
+STU1420,Grade 11,Biology,89.6,82.3,88.8,16.8,3.91,High Performer
+STU1421,Grade 9,Physics,73.6,73.1,63.5,5.9,3.16,Average Performer
+STU1422,Grade 11,Physics,82.1,74.4,71.5,7.5,3.03,Average Performer
+STU1423,Grade 12,Mathematics,69.9,69.1,86.7,7.5,2.69,Average Performer
+STU1424,Grade 11,Biology,71.1,58.6,77.4,8.1,3.11,Average Performer
+STU1425,Grade 9,Mathematics,79.3,64.7,55.9,10.4,3.27,Average Performer
+STU1426,Grade 9,Computer Science,91.2,88.5,85.5,19.5,3.71,High Performer
+STU1427,Grade 10,Physics,53.4,51.8,49.0,5.7,1.97,At Risk
+STU1428,Grade 9,Physics,85.6,67.7,76.2,5.6,3.12,Average Performer
+STU1429,Grade 10,Biology,86.1,86.0,88.3,19.2,4.0,High Performer
+STU1430,Grade 9,Commerce,63.4,57.6,64.8,11.0,2.64,Average Performer
+STU1431,Grade 10,Mathematics,89.0,90.4,91.4,13.2,3.72,High Performer
+STU1432,Grade 12,Computer Science,90.4,83.6,84.7,12.9,4.0,High Performer
+STU1433,Grade 12,Mathematics,72.4,62.9,68.2,7.1,2.57,Average Performer
+STU1434,Grade 10,Commerce,68.4,66.1,78.2,8.4,2.73,Average Performer
+STU1435,Grade 10,Commerce,85.2,93.1,96.7,11.3,3.67,High Performer
+STU1436,Grade 10,Biology,93.6,93.7,93.2,14.9,3.31,High Performer
+STU1437,Grade 11,Biology,90.1,77.9,90.8,16.7,3.61,High Performer
+STU1438,Grade 11,Biology,91.1,75.6,88.7,18.2,3.64,High Performer
+STU1439,Grade 11,Mathematics,76.9,63.7,74.0,11.4,3.04,Average Performer
+STU1440,Grade 11,Commerce,84.9,84.7,86.4,14.4,3.59,High Performer
+STU1441,Grade 11,Computer Science,54.9,49.2,46.8,2.2,2.27,At Risk
+STU1442,Grade 12,Computer Science,78.1,56.6,66.7,10.3,2.66,Average Performer
+STU1443,Grade 10,Physics,91.3,79.6,85.4,12.1,3.9,High Performer
+STU1444,Grade 9,Biology,96.8,94.3,87.5,9.0,3.63,High Performer
+STU1445,Grade 10,Mathematics,98.7,90.0,84.4,11.2,3.63,High Performer
+STU1446,Grade 9,Physics,62.6,61.4,56.2,4.9,1.84,At Risk
+STU1447,Grade 12,Physics,68.7,34.0,68.0,4.6,2.14,At Risk
+STU1448,Grade 9,Commerce,88.2,95.6,95.0,16.8,3.77,High Performer
+STU1449,Grade 12,Biology,75.5,58.5,52.3,12.8,2.85,Average Performer
+STU1450,Grade 10,Commerce,71.0,64.0,80.9,7.1,2.1,Average Performer
+STU1451,Grade 11,Physics,69.9,67.8,88.0,6.6,2.38,Average Performer
+STU1452,Grade 10,Commerce,79.0,76.2,77.0,7.3,3.21,Average Performer
+STU1453,Grade 10,Computer Science,74.6,61.7,84.5,6.3,2.25,Average Performer
+STU1454,Grade 10,Computer Science,83.0,59.6,70.5,9.1,2.53,Average Performer
+STU1455,Grade 10,Computer Science,74.8,62.1,59.2,12.1,2.48,Average Performer
+STU1456,Grade 9,Mathematics,96.9,88.9,81.3,18.5,3.53,High Performer
+STU1457,Grade 9,Physics,88.5,93.6,99.1,11.9,3.56,High Performer
+STU1458,Grade 11,Biology,91.4,78.2,85.5,13.2,3.95,High Performer
+STU1459,Grade 9,Biology,83.4,70.2,88.0,6.3,3.18,High Performer
+STU1460,Grade 9,Mathematics,49.2,53.1,51.4,4.5,1.61,At Risk
+STU1461,Grade 12,Biology,75.0,44.0,55.8,3.4,1.63,At Risk
+STU1462,Grade 9,Mathematics,91.2,86.7,88.1,17.2,3.84,High Performer
+STU1463,Grade 11,Biology,90.6,88.9,95.9,18.4,3.5,High Performer
+STU1464,Grade 12,Computer Science,74.0,56.1,63.3,8.4,2.83,Average Performer
+STU1465,Grade 11,Mathematics,88.2,88.5,95.2,20.1,3.65,High Performer
+STU1466,Grade 9,Mathematics,92.3,87.3,92.9,14.7,3.78,High Performer
+STU1467,Grade 10,Biology,47.8,55.1,68.0,5.0,1.53,At Risk
+STU1468,Grade 9,Commerce,56.8,47.1,60.0,6.6,2.19,At Risk
+STU1469,Grade 10,Biology,82.1,74.1,74.4,9.1,2.74,High Performer
+STU1470,Grade 9,Physics,93.7,91.9,82.9,21.1,3.35,High Performer
+STU1471,Grade 10,Mathematics,56.6,50.0,66.5,4.4,1.63,At Risk
+STU1472,Grade 10,Commerce,88.4,84.7,93.5,14.9,3.85,High Performer
+STU1473,Grade 9,Commerce,88.4,94.1,91.1,16.1,3.41,High Performer
+STU1474,Grade 10,Computer Science,83.1,64.9,88.0,15.8,2.75,Average Performer
+STU1475,Grade 9,Physics,67.2,53.5,65.0,11.5,2.95,Average Performer
+STU1476,Grade 12,Physics,82.1,60.2,53.9,10.4,3.04,Average Performer
+STU1477,Grade 9,Computer Science,89.1,77.9,85.4,17.6,3.76,High Performer
+STU1478,Grade 12,Biology,80.1,87.1,96.1,11.6,3.58,High Performer
+STU1479,Grade 11,Mathematics,69.3,40.0,41.1,1.1,1.94,At Risk
+STU1480,Grade 9,Biology,60.5,43.8,51.2,5.0,1.62,At Risk
+STU1481,Grade 10,Computer Science,49.2,55.7,54.6,3.9,2.25,At Risk
+STU1482,Grade 11,Biology,59.0,34.0,45.1,2.4,1.59,At Risk
+STU1483,Grade 11,Physics,60.4,59.2,43.4,6.9,2.29,At Risk
+STU1484,Grade 12,Mathematics,78.1,75.1,74.7,9.0,2.88,Average Performer
+STU1485,Grade 10,Physics,76.0,67.5,62.1,7.5,2.38,Average Performer
+STU1486,Grade 11,Commerce,75.6,56.5,73.8,12.5,3.32,Average Performer
+STU1487,Grade 11,Computer Science,73.2,70.7,64.6,7.9,3.04,Average Performer
+STU1488,Grade 11,Physics,84.8,66.1,88.0,10.4,2.1,Average Performer
+STU1489,Grade 11,Mathematics,96.9,88.9,88.0,14.4,3.91,High Performer
+STU1490,Grade 10,Physics,97.2,88.3,84.2,15.1,3.58,High Performer
+STU1491,Grade 10,Mathematics,86.7,71.8,78.7,8.8,2.76,Average Performer
+STU1492,Grade 10,Computer Science,97.5,79.4,87.2,15.5,3.42,High Performer
+STU1493,Grade 9,Computer Science,88.7,81.3,89.0,15.4,3.63,High Performer
+STU1494,Grade 12,Biology,92.6,95.9,89.7,19.0,3.42,High Performer
+STU1495,Grade 9,Commerce,48.1,30.7,40.6,7.4,2.23,At Risk
+STU1496,Grade 12,Computer Science,83.3,84.8,90.5,16.5,3.33,High Performer
+STU1497,Grade 11,Physics,63.8,64.9,71.1,12.1,3.01,Average Performer
+STU1498,Grade 10,Computer Science,74.6,73.0,81.1,11.8,2.93,Average Performer
+STU1499,Grade 12,Computer Science,99.3,80.3,97.1,15.0,3.97,High Performer
+STU1500,Grade 12,Commerce,92.1,80.5,86.7,16.0,3.53,High Performer
+STU1501,Grade 9,Biology,84.4,69.2,88.0,11.7,3.14,Average Performer
+STU1502,Grade 10,Physics,68.7,57.7,61.9,9.2,3.0,Average Performer
+STU1503,Grade 9,Biology,81.7,69.1,56.2,8.2,2.81,Average Performer
+STU1504,Grade 10,Biology,96.0,82.7,80.8,20.5,3.93,High Performer
+STU1505,Grade 11,Commerce,58.9,42.7,44.7,5.7,1.48,At Risk
+STU1506,Grade 11,Mathematics,70.0,69.6,75.0,5.3,2.92,Average Performer
+STU1507,Grade 12,Mathematics,42.8,45.7,44.3,3.6,2.5,At Risk
+STU1508,Grade 11,Physics,98.3,77.0,89.4,16.4,3.45,High Performer
+STU1509,Grade 12,Biology,75.5,82.0,53.5,10.9,2.38,Average Performer
+STU1510,Grade 11,Biology,100.0,81.4,80.6,14.6,3.3,High Performer
+STU1511,Grade 12,Physics,39.4,44.3,27.2,4.4,2.48,At Risk
+STU1512,Grade 12,Biology,91.1,88.8,82.2,17.8,3.16,High Performer
+STU1513,Grade 10,Computer Science,88.6,89.8,89.1,11.8,3.5,High Performer
+STU1514,Grade 11,Physics,90.6,82.5,86.6,18.1,3.6,High Performer
+STU1515,Grade 12,Computer Science,65.9,71.5,64.6,9.2,2.57,Average Performer
+STU1516,Grade 11,Physics,72.4,51.2,56.6,2.2,1.5,At Risk
+STU1517,Grade 10,Commerce,93.6,84.7,88.9,13.9,3.74,High Performer
+STU1518,Grade 10,Commerce,91.4,76.9,90.3,14.8,3.75,High Performer
+STU1519,Grade 11,Commerce,67.6,41.1,45.3,4.8,2.17,At Risk
+STU1520,Grade 11,Biology,80.7,60.0,62.7,7.2,2.78,Average Performer
+STU1521,Grade 9,Commerce,71.5,62.0,68.7,14.0,2.97,Average Performer
+STU1522,Grade 11,Biology,74.8,54.8,66.8,11.2,2.76,Average Performer
+STU1523,Grade 11,Commerce,52.7,52.9,22.4,5.3,2.37,At Risk
+STU1524,Grade 9,Computer Science,55.9,32.1,61.7,4.9,1.84,At Risk
+STU1525,Grade 10,Biology,94.3,87.2,85.2,12.8,3.41,High Performer
+STU1526,Grade 11,Physics,48.9,28.6,54.5,2.4,2.24,At Risk
+STU1527,Grade 12,Mathematics,69.3,72.1,67.6,16.0,2.69,Average Performer
+STU1528,Grade 10,Mathematics,51.2,35.3,62.6,2.7,1.98,At Risk
+STU1529,Grade 12,Physics,71.7,78.6,64.1,14.1,2.73,Average Performer
+STU1530,Grade 12,Biology,76.4,74.0,74.4,4.6,2.67,Average Performer
+STU1531,Grade 10,Commerce,81.8,73.6,62.4,9.6,2.71,Average Performer
+STU1532,Grade 9,Mathematics,88.3,91.6,89.4,9.0,3.79,High Performer
+STU1533,Grade 9,Commerce,100.0,86.7,94.7,14.7,3.7,High Performer
+STU1534,Grade 9,Commerce,82.8,84.0,95.7,13.1,3.49,High Performer
+STU1535,Grade 12,Computer Science,81.1,65.1,55.6,9.1,2.51,Average Performer
+STU1536,Grade 12,Biology,77.4,54.3,70.5,10.2,3.0,Average Performer
+STU1537,Grade 9,Physics,78.5,58.4,62.1,7.6,2.83,Average Performer
+STU1538,Grade 9,Commerce,73.7,64.7,69.3,12.7,2.57,Average Performer
+STU1539,Grade 11,Biology,93.6,93.4,89.9,17.3,4.0,High Performer
+STU1540,Grade 10,Physics,58.3,40.1,59.0,6.7,2.05,At Risk
+STU1541,Grade 10,Computer Science,90.6,85.1,87.4,14.2,3.75,High Performer
+STU1542,Grade 9,Computer Science,59.6,25.1,42.0,7.2,1.58,At Risk
+STU1543,Grade 9,Commerce,89.5,84.0,89.3,12.0,3.89,High Performer
+STU1544,Grade 9,Physics,94.9,85.5,83.5,20.8,3.62,High Performer
+STU1545,Grade 12,Computer Science,78.5,59.2,76.4,16.0,3.06,Average Performer
+STU1546,Grade 11,Computer Science,55.0,40.8,42.3,4.3,1.78,At Risk
+STU1547,Grade 10,Biology,76.4,52.0,61.9,8.5,2.4,At Risk
+STU1548,Grade 10,Mathematics,65.0,34.0,55.6,8.1,1.99,At Risk
+STU1549,Grade 10,Physics,72.1,70.8,68.9,13.0,2.67,Average Performer
+STU1550,Grade 9,Biology,88.2,79.3,93.1,22.6,3.62,High Performer
+STU1551,Grade 11,Physics,99.2,81.7,86.1,12.3,3.76,High Performer
+STU1552,Grade 11,Computer Science,47.8,36.0,63.3,5.1,1.94,At Risk
+STU1553,Grade 11,Physics,94.2,78.4,85.9,14.4,3.67,High Performer
+STU1554,Grade 9,Computer Science,99.5,83.6,92.4,12.5,3.85,High Performer
+STU1555,Grade 12,Mathematics,67.0,69.5,53.5,9.2,3.08,Average Performer
+STU1556,Grade 12,Biology,73.1,66.2,69.6,6.0,2.52,Average Performer
+STU1557,Grade 10,Biology,89.8,76.0,91.0,18.1,3.75,High Performer
+STU1558,Grade 11,Mathematics,96.2,88.7,98.3,18.9,4.0,High Performer
+STU1559,Grade 10,Computer Science,76.3,60.4,73.2,5.5,2.92,Average Performer
+STU1560,Grade 12,Commerce,89.2,100.0,99.3,16.9,3.78,High Performer
+STU1561,Grade 11,Commerce,94.9,93.8,94.0,11.5,3.64,High Performer
+STU1562,Grade 12,Commerce,96.8,83.5,88.8,17.4,4.0,High Performer
+STU1563,Grade 10,Mathematics,55.9,32.8,62.6,4.6,2.48,At Risk
+STU1564,Grade 11,Biology,88.7,77.6,90.4,14.2,3.71,High Performer
+STU1565,Grade 12,Mathematics,56.9,51.6,46.8,4.2,2.09,At Risk
+STU1566,Grade 9,Computer Science,85.7,72.0,90.0,17.8,3.75,Average Performer
+STU1567,Grade 9,Physics,67.4,48.8,56.4,7.1,1.78,At Risk
+STU1568,Grade 10,Computer Science,91.0,88.2,91.0,17.8,4.0,High Performer
+STU1569,Grade 11,Mathematics,60.8,29.8,45.9,7.4,2.11,At Risk
+STU1570,Grade 9,Biology,80.8,68.8,66.8,6.9,2.76,Average Performer
+STU1571,Grade 9,Commerce,82.1,88.0,80.8,14.8,3.8,High Performer
+STU1572,Grade 11,Mathematics,47.9,52.8,37.0,7.2,2.12,At Risk
+STU1573,Grade 10,Commerce,69.2,57.7,56.9,12.4,3.12,Average Performer
+STU1574,Grade 11,Physics,76.4,67.5,69.6,9.2,2.99,Average Performer
+STU1575,Grade 11,Computer Science,88.5,86.8,87.3,16.0,3.57,High Performer
+STU1576,Grade 9,Physics,91.9,91.5,94.1,14.6,3.88,High Performer
+STU1577,Grade 12,Biology,90.2,93.5,91.8,14.9,3.8,High Performer
+STU1578,Grade 12,Mathematics,71.1,70.1,50.0,14.5,3.05,Average Performer
+STU1579,Grade 12,Biology,75.9,59.5,83.5,9.1,2.85,Average Performer
+STU1580,Grade 11,Computer Science,84.6,82.2,87.7,12.3,3.47,High Performer
+STU1581,Grade 11,Physics,96.5,93.2,83.5,18.4,3.66,High Performer
+STU1582,Grade 10,Mathematics,71.7,31.7,30.8,1.1,2.27,At Risk
+STU1583,Grade 10,Commerce,53.7,62.0,44.3,6.2,1.43,At Risk
+STU1584,Grade 10,Biology,74.7,53.1,68.7,10.5,2.83,Average Performer
+STU1585,Grade 12,Commerce,65.7,32.9,62.5,5.0,1.69,At Risk
+STU1586,Grade 9,Computer Science,51.3,42.0,36.2,8.6,1.7,At Risk
+STU1587,Grade 10,Physics,82.3,70.9,63.6,7.4,2.58,Average Performer
+STU1588,Grade 10,Physics,77.0,77.6,71.8,7.5,3.09,Average Performer
+STU1589,Grade 10,Mathematics,71.1,71.9,67.6,10.2,2.4,Average Performer
+STU1590,Grade 12,Physics,93.1,79.3,92.1,13.4,3.45,High Performer
+STU1591,Grade 9,Computer Science,91.3,84.1,94.7,9.0,3.7,High Performer
+STU1592,Grade 12,Commerce,71.7,71.4,72.9,13.2,2.6,Average Performer
+STU1593,Grade 10,Commerce,44.1,39.1,51.9,6.7,1.66,At Risk
+STU1594,Grade 12,Mathematics,64.9,48.0,76.5,10.3,2.73,At Risk
+STU1595,Grade 10,Mathematics,68.6,65.8,57.1,9.4,2.73,Average Performer
+STU1596,Grade 9,Mathematics,81.2,81.1,67.5,7.6,2.87,Average Performer
+STU1597,Grade 10,Physics,73.6,62.7,75.7,9.6,2.61,Average Performer
+STU1598,Grade 9,Computer Science,94.3,76.2,91.4,12.8,3.86,High Performer
+STU1599,Grade 11,Mathematics,82.2,67.8,68.1,8.6,3.24,Average Performer
+STU1600,Grade 10,Mathematics,87.0,80.3,81.8,14.6,3.68,High Performer

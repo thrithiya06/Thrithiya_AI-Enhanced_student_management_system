@@ -1,0 +1,82 @@
+{
+  "model_type": "DecisionTreeClassifier",
+  "criterion": "gini",
+  "max_depth": 5,
+  "dataset_size": 600,
+  "train_size": 480,
+  "test_size": 120,
+  "test_accuracy": 0.95,
+  "cv_5fold_mean_accuracy": 0.9517,
+  "cv_5fold_std": 0.0033,
+  "classes": [
+    "At Risk",
+    "Average Performer",
+    "High Performer"
+  ],
+  "feature_columns": [
+    "attendance_percentage",
+    "exam_marks",
+    "assignment_score",
+    "study_hours_per_week",
+    "previous_gpa"
+  ],
+  "feature_importances": {
+    "attendance_percentage": 0.0979,
+    "exam_marks": 0.8135,
+    "assignment_score": 0.0551,
+    "study_hours_per_week": 0.0088,
+    "previous_gpa": 0.0248
+  },
+  "confusion_matrix": [
+    [
+      28,
+      3,
+      0
+    ],
+    [
+      2,
+      43,
+      1
+    ],
+    [
+      0,
+      0,
+      43
+    ]
+  ],
+  "classification_report": {
+    "At Risk": {
+      "precision": 0.9333333333333333,
+      "recall": 0.9032258064516129,
+      "f1-score": 0.9180327868852459,
+      "support": 31.0
+    },
+    "Average Performer": {
+      "precision": 0.9347826086956522,
+      "recall": 0.9347826086956522,
+      "f1-score": 0.9347826086956522,
+      "support": 46.0
+    },
+    "High Performer": {
+      "precision": 0.9772727272727273,
+      "recall": 1.0,
+      "f1-score": 0.9885057471264368,
+      "support": 43.0
+    },
+    "accuracy": 0.95,
+    "macro avg": {
+      "precision": 0.9484628897672375,
+      "recall": 0.9460028050490884,
+      "f1-score": 0.9471070475691117,
+      "support": 120.0
+    },
+    "weighted avg": {
+      "precision": 0.9496338383838385,
+      "recall": 0.95,
+      "f1-score": 0.9497063626656617,
+      "support": 120.0
+    }
+  },
+  "classification_report_text": "                   precision    recall  f1-score   support\n\n          At Risk       0.93      0.90      0.92        31\nAverage Performer       0.93      0.93      0.93        46\n   High Performer       0.98      1.00      0.99        43\n\n         accuracy                           0.95       120\n        macro avg       0.95      0.95      0.95       120\n     weighted avg       0.95      0.95      0.95       120\n",
+  "tree_rules_preview": "|--- exam_marks <= 75.85\n|   |--- exam_marks <= 53.50\n|   |   |--- assignment_score <= 68.15\n|   |   |   |--- class: 0\n|   |   |--- assignment_score >  68.15\n|   |   |   |--- class: 1\n|   |--- exam_marks >  53.50\n|   |   |--- attendance_percentage <= 64.00\n|   |   |   |--- study_hours_per_week <= 7.75\n|   |   |   |   |--- class: 0\n|   |   |   |--- study_hours_per_week >  7.75\n|   |   |   |   |--- class: 1\n|   |   |--- attendance_percentage >  64.00\n|   |   |   |--- previous_gpa <= 3.42\n|   |   |   |   |--- exam_marks <= 72.60\n|   |   |   |   |   |--- class: 1\n|   |   |   |   |--- exam_marks >  72.60\n|   |   |   |   |   |--- class: 1\n|   |   |   |--- previous_gpa >  3.42\n|   |   |   |   |--- class: 2\n|--- exam_marks >  75.85\n|   |--- assignment_score <= 77.50\n|   |   |--- exam_marks <= 81.55\n|   |   |   |--- class: 1\n|   |   |--- exam_marks >  81.55\n|   |   |   |--- class: 2\n|   |--- assignment_score >  77.50\n|   |   |--- assignment_score <= 79.95\n|   |   |   |--- class: 2\n|   |   |--- assignment_score >  79.95\n|   |   |   |--- attendance_percentage <= 81.45\n|   |   |   |   |--- study_hours_per_week <= 16.85\n|   |   |   |   |   |--- class: 2\n|   |   |   |   |--- study_hours_per_week >  16.85\n|   |   |   |   |   |--- class: 2\n|   |   |   |--- attendance_percentage >  81.45\n|   |   |   |   |--- class: 2\n"
+}
