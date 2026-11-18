@@ -7,7 +7,7 @@ from fastapi.testclient import TestClient
 backend_path = os.path.join(os.path.dirname(__file__), "..", "Backend")
 sys.path.insert(0, os.path.abspath(backend_path))
 
-from main import app
+from run import app
 
 class TestRBACRoutes(unittest.TestCase):
     @classmethod

@@ -85,12 +85,26 @@ pip install -r requirements.txt
 ### Step 2: Start the Application Server
 Run the FastAPI application from the project root:
 ```bash
-uvicorn main:app --app-dir Backend --host 127.0.0.1 --port 8000 --reload
+python run.py
 ```
+*(Alternative: `uvicorn run:app --reload --port 8000`, or `cd Backend && uvicorn main:app --reload`)*
 
 ### Step 3: Open in Your Browser
 - Application URL: **`http://127.0.0.1:8000/`**
 - Interactive Swagger API Documentation: **`http://127.0.0.1:8000/docs`**
+- System Health Status: **`http://127.0.0.1:8000/api/system/status`**
+
+### Step 4: Sign-In Credentials (Role-Based Demo Accounts)
+
+The application features a **single unified login screen** at `http://127.0.0.1:8000/`. Users do not choose their role on the login page; the backend authenticates the credentials, securely identifies the role, and redirects the user to their designated dashboard:
+
+| Role | Name | Email (Username) | Password | Target Dashboard & Permissions |
+| :--- | :--- | :--- | :--- | :--- |
+| **Admin** | Thrithiya | `admin@school.edu` | `admin123` | **Admin Dashboard**<br>• Universal access to all student records across all grades<br>• Enroll new students and delete records<br>• System-wide metrics and user account overview |
+| **Faculty** | Prof. R. Karthik | `karthik@school.edu` | `teacher123` | **Faculty Academic Dashboard**<br>• Filtered view strictly for assigned streams (*Computer Science & Mathematics*)<br>• Log classroom attendance (`Present`/`Absent`/`Late`)<br>• Update exam scores, assignment marks, and GPA |
+| **Student** | Aarav Sharma | `aarav.sharma@school.edu` | `student123` | **Student Academic Portal**<br>• Scoped strictly to personal telemetry (*STU1001*)<br>• View personal GPA, attendance %, and coursework scores<br>• View CART Decision Tree risk prediction & Groq LLM diagnostic report |
+
+> **Note on Security:** Attempting to access restricted routes or APIs belonging to another role will trigger an immediate **403 Forbidden Access Denied** response.
 
 ---
 

@@ -73,7 +73,7 @@ CREATE TABLE IF NOT EXISTS ai_reports (
 -- ============================================================================
 
 INSERT IGNORE INTO users (id, full_name, email, password_hash, role) VALUES
-(1, 'Thrithiya Admin', 'admin@school.edu', 'pbkdf2:sha256:admin123', 'Admin'),
+(1, 'Thrithiya', 'admin@school.edu', 'pbkdf2:sha256:admin123', 'Admin'),
 (2, 'Prof. R. Karthik', 'karthik@school.edu', 'pbkdf2:sha256:teacher123', 'Teacher'),
 (3, 'Aarav Sharma', 'aarav.sharma@school.edu', 'pbkdf2:sha256:student123', 'Student');
 

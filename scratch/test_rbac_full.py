@@ -18,7 +18,7 @@ from rbac import (
 from database import SessionLocal, get_db
 import models
 import schemas
-import main
+import run
 
 class TestRBACComprehensive(unittest.TestCase):
     @classmethod
